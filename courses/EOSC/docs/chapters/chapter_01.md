@@ -8,7 +8,7 @@
 
     **Duration**
 
-    5–10 minutes.
+    5–15 minutes.
 
     **Points raised by participants in the delivered course**
 
